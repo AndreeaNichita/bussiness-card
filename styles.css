@@ -1,0 +1,66 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #ddebf8;
+    color: #3e64b7;
+    border: 6px solid #d8cefe;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    animation: plutire 4s ease-in-out infinite;
+
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.card:hover {
+    transform: scale(2);
+    box-shadow: 0 10px 20px rgba(0,0,0,0,2) ;
+}
+
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/* Am creat o animație numită "plutire" */
+@keyframes plutire {
+  0% {
+    transform: translateY(0px); /* Poziția inițială */
+  }
+  50% {
+    transform: translateY(-15px); /* Se ridică la jumătatea animației */
+  }
+  100% {
+    transform: translateY(0px); /* Revine la poziția de start */
+  }
+}
